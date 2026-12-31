@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Production build
+frontend/dist/
+dist/
+
+# Environment files
+.env
+frontend/.env
+.env.local
+
+# .NET build output
+backend/**/bin/
+backend/**/obj/
+
+# Editor / OS files
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
